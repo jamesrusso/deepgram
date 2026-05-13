@@ -8,7 +8,6 @@
 # the necessary dependencies and modules.
 
 require 'faraday'
-require 'dotenv/load'
 
 # Load version information
 require_relative 'deepgram/version'

@@ -1,5 +1,11 @@
 # frozen_string_literal: true
 
+begin
+  require 'dotenv/load'
+rescue LoadError
+  # dotenv is a development-only dependency; safe to skip when unavailable
+end
+
 require 'deepgram'
 require 'webmock/rspec'
 

@@ -2,6 +2,13 @@
 # frozen_string_literal: true
 
 require 'bundler/setup'
+
+begin
+  require 'dotenv/load'
+rescue LoadError
+  # dotenv is a development-only dependency; safe to skip when unavailable
+end
+
 require 'deepgram'
 
 # You can add fixtures and/or initialization code here to make experimenting
